@@ -1,0 +1,13 @@
+{
+  "name": "tianjin-heping-perspective",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node render_fast.mjs scene.html preview.mp4 --preview --to=24 --mink=2 --shutter=0.25",
+    "render": "node render_fast.mjs scene.html tianjin-tide.mp4 --to=24 --fps=60 --scale=.8 --mink=4 --maxk=8 --step=2.8 --shutter=.61"
+  },
+  "dependencies": {
+    "playwright": "1.60.0",
+    "three": "0.170.0"
+  }
+}
